@@ -11,7 +11,7 @@ $ git switch main-swig
 $ mkdir _swig
 $ cd _swig
 $ cmake .. -DBUILD_SHARED_LIBS:BOOL=ON -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=$(pwd)/INSTALL
-$ cmake --build . -j5
+$ cmake --build . --config Release -j5
 $ cd swig
 $ python advection_cpp.py
 ```
