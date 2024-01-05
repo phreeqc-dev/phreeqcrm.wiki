@@ -25,7 +25,7 @@ code .github/workflows/distro.yml
 ```
 
 Commit and push changes:
-(upstream = git@github.com:usgs-coupled/phreeqcrm.git)
+```upstream = git@github.com:usgs-coupled/phreeqcrm.git```
 
 ```
 git commit -m"Fixes for hotfix 3"
@@ -54,19 +54,12 @@ Create new release:
 ```
 open https://github.com/usgs-coupled/phreeqcrm/releases
 ```
-
-Click 'Draft a new release'
-
-Click 'Choose a tag'
-
-Type in the new tag (ie v3.7.3-hostfix-3)
-
-Set target branch (ie hotfix-v3.7.3)
-
-Update 'Release title' (ie phreeqcrm-3.7.3-15968-hotfix-3)
-
-Update 'Describe this release' (ie 2024-01-04 ...)
-
-Drag and drop tarball contents to the 'Attach binaries ...'
+1. Click 'Draft a new release'
+2. Click 'Choose a tag'
+3. Type in the new tag (ie v3.7.3-hostfix-3)
+4. Set target branch (ie hotfix-v3.7.3)
+5. Update 'Release title' (ie phreeqcrm-3.7.3-15968-hotfix-3)
+6. Update 'Describe this release' (ie 2024-01-04 ...)
+7. Drag and drop tarball contents to the 'Attach binaries ...'
 
 [Example](https://github.com/usgs-coupled/phreeqcrm/assets/7538707/e2b9afe4-5ace-4f75-8abb-775beebc092e)
