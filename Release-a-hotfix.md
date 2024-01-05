@@ -1,40 +1,40 @@
 Create branch from tag:
 
-```
+```bash
 git checkout -b hotfix-v3.7.3 v3.7.3-hotfix-2
 ```
 
 Fix bug(s):
 
-```
+```bash
 cd phreeqcrm
 code .
 ```
 
 Review previous changes made to distro.yml:
 
-```
+```bash
 # git diff COMMIT~ COMMIT
 git diff v3.7.3-hotfix-2~ v3.7.3-hotfix-2
 ```
 
 Update distro.yml for release:
 
-```
+```bash
 code .github/workflows/distro.yml
 ```
 
 Commit and push changes:
 ```upstream = git@github.com:usgs-coupled/phreeqcrm.git```
 
-```
+```bash
 git commit -m"Fixes for hotfix 3"
 git push --set-upstream upstream hotfix-v3.7.3
 ```
 
 Verify build:
 
-```
+```bash
 open https://github.com/usgs-coupled/phreeqcrm/actions
 ```
 
@@ -42,16 +42,13 @@ Download 'tarball' artifact (from Summary)
 
 Artifacts are stored for 90 days
 
-```
+```bash
 open https://github.com/usgs-coupled/phreeqcrm/actions/runs/7416675632
 ```
 
-
-
-
 Create new release:
 
-```
+```bash
 open https://github.com/usgs-coupled/phreeqcrm/releases
 ```
 1. Click 'Draft a new release'
